@@ -1,0 +1,14 @@
+spring:
+  application:
+    name:  CNKart
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate.ddl-auto: update
+  datasource:
+    url: jdbc:h2:mem:cnkartdb
+    username: sa
+    password: 
+    driverClassName:  org.h2.Driver
+#This  driver classname line for sql or h2 is optional as in recent sb versions it finds driver based on the url itself
+  h2:
+    console.enabled:  true
